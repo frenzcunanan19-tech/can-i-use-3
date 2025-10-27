@@ -23,7 +23,7 @@ input{
 .navbar ul {
   list-style: none;
   display: flex;
-  gap: 10px;
+  gap: 2px;
   margin: 0;
   padding: 0;
 }
@@ -42,7 +42,7 @@ input{
   padding: 13px;
   font-size: 20px;
   font-weight: bold;
-  margin: 28px 65px;
+  margin: 28px 90px;
 }
 
 .search-bar input {
@@ -61,66 +61,61 @@ input{
   display: flex;
   align-items: flex-start;
   margin-top: 90px;
-  margin: 40px 90px;
-  padding: 20px 20px 130px;
+  margin: 10px 90px;
+  padding: 18px 20px 70px;
   position: relative;
   top: 2px;
 }
 
-.side-tag {
+.side {
   background: #b4371a;
   color: white;
   font-size: 20px;
   font-weight: bold;
-  padding-left: 2px;
   padding: 8px 10px;
-  position: relative;
-  margin-left: 1px;
-  left: 2;
-  top: 15px;
+  margin-left: -51px;
+  margin-right: 10px;
 }
 
-.main-info {
-padding-top: 40px;
+.info {
+padding-top: 10px;
 }
 
-.main-info h2 {
-  color: #3b2312;
+.info h2 {
+  color: #000000;
   margin-top: 1px;
-  padding-bottom: 40px;
+  padding-bottom: 10px;
   font-size: 34px;
 }
 
-.main-info p {
+.info p {
   font-size: 20px;
   line-height: 1;
   gap: 900px;
-  margin-bottom: 99px;
+  margin-bottom: 50px;
 }
 .browser-grid{
-  padding-bottom: 20px;
+  padding-bottom: 2px;
 }
 
 .browser{
   display: grid;
   grid-template-columns: repeat(11, 1fr);
-  gap: 2px;
+  gap: 1px;
   text-align: center;
-  font-size: 12px;
-  padding-top: 9px;
+  font-size: 11px;
+  padding-top: -5px;
 }
 
 .header { 
      border-bottom: 5px solid #000000;
   color: rgb(0, 0, 0);
   font-weight: bold;
-  padding: 6px 0;
-
 }
 
 .cell {
-  padding-bottom: 90px;
-  padding: 2px 35px 9px;
+  padding-bottom: 30px;
+  padding: 1px 32px 5px;
   color: white;
 }
 
